@@ -1,0 +1,7 @@
+ccxt==4.3.90
+pandas==2.2.2
+pandas-ta==0.3.14b
+python-dotenv==1.0.1
+schedule==1.2.2
+loguru==0.7.2
+requests==2.32.3
